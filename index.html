@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusCraft - Lifestyle Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                    <span class="logo-text">NexusCraft</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Categories <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" data-category="fashion">Fashion & Accessories</a></li>
+                            <li><a href="#" data-category="beauty">Health & Beauty</a></li>
+                            <li><a href="#" data-category="home">Home & Garden</a></li>
+                            <li><a href="#" data-category="travel">Travel & Accommodation</a></li>
+                            <li><a href="#" data-category="finance">Finance & Insurance</a></li>
+                            <li><a href="#" data-category="food">Food & Beverage</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="search-icon" id="searchIcon">
+                    <i class="fas fa-search"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search articles...">
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to NexusCraft</h1>
+                <p class="hero-subtitle">Discover the finest in lifestyle, from fashion to food, travel to home décor</p>
+                <a href="#featured" class="btn-primary">Explore Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Explore Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="fashion">
+                    <div class="category-icon">
+                        <i class="fas fa-shirt"></i>
+                    </div>
+                    <h3>Fashion & Accessories</h3>
+                    <p>Latest trends and style guides</p>
+                </div>
+                <div class="category-card" data-category="beauty">
+                    <div class="category-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Health & Beauty</h3>
+                    <p>Wellness and beauty tips</p>
+                </div>
+                <div class="category-card" data-category="home">
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Home & Garden</h3>
+                    <p>Transform your living space</p>
+                </div>
+                <div class="category-card" data-category="travel">
+                    <div class="category-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Travel & Accommodation</h3>
+                    <p>Discover amazing destinations</p>
+                </div>
+                <div class="category-card" data-category="finance">
+                    <div class="category-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Finance & Insurance</h3>
+                    <p>Smart money management</p>
+                </div>
+                <div class="category-card" data-category="food">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Food & Beverage</h3>
+                    <p>Culinary adventures await</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles Section -->
+    <section class="featured-section" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Articles</h2>
+                <div id="searchResultsInfo" class="search-results-info" style="display: none;"></div>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="fashion">Fashion</button>
+                    <button class="filter-tab" data-filter="beauty">Beauty</button>
+                    <button class="filter-tab" data-filter="home">Home</button>
+                    <button class="filter-tab" data-filter="travel">Travel</button>
+                    <button class="filter-tab" data-filter="finance">Finance</button>
+                    <button class="filter-tab" data-filter="food">Food</button>
+                </div>
+            </div>
+            
+            <div class="articles-grid" id="articlesGrid">
+                <!-- Articles will be loaded dynamically -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <!-- Pagination buttons will be generated dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#E8C5C3"/>
+                            <path d="M20 8L25 18H15L20 8Z" fill="white" opacity="0.8"/>
+                            <circle cx="20" cy="25" r="6" fill="white" opacity="0.8"/>
+                        </svg>
+                        <span>NexusCraft</span>
+                    </div>
+                    <p class="footer-description">Your guide to a beautiful lifestyle. Discover inspiration in fashion, beauty, home, travel, and more.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-category="fashion">Fashion & Accessories</a></li>
+                        <li><a href="#" data-category="beauty">Health & Beauty</a></li>
+                        <li><a href="#" data-category="home">Home & Garden</a></li>
+                        <li><a href="#" data-category="travel">Travel & Accommodation</a></li>
+                        <li><a href="#" data-category="finance">Finance & Insurance</a></li>
+                        <li><a href="#" data-category="food">Food & Beverage</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get updates on our latest articles</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 NexusCraft. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

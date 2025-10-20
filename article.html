@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - NexusCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/article.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                    <span class="logo-text">NexusCraft</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Categories <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#featured" data-category="fashion">Fashion & Accessories</a></li>
+                            <li><a href="index.html#featured" data-category="beauty">Health & Beauty</a></li>
+                            <li><a href="index.html#featured" data-category="home">Home & Garden</a></li>
+                            <li><a href="index.html#featured" data-category="travel">Travel & Accommodation</a></li>
+                            <li><a href="index.html#featured" data-category="finance">Finance & Insurance</a></li>
+                            <li><a href="index.html#featured" data-category="food">Food & Beverage</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="search-icon" id="searchIcon">
+                    <i class="fas fa-search"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <article class="article-page">
+        <div class="container">
+            <div class="article-header" id="articleHeader">
+                <!-- Will be populated by JavaScript -->
+            </div>
+            
+            <div class="article-body">
+                <div class="article-main" id="articleMain">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+                
+                <aside class="article-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="index.html#featured"><i class="fas fa-shirt"></i> Fashion & Accessories</a></li>
+                            <li><a href="index.html#featured"><i class="fas fa-spa"></i> Health & Beauty</a></li>
+                            <li><a href="index.html#featured"><i class="fas fa-home"></i> Home & Garden</a></li>
+                            <li><a href="index.html#featured"><i class="fas fa-plane"></i> Travel & Accommodation</a></li>
+                            <li><a href="index.html#featured"><i class="fas fa-piggy-bank"></i> Finance & Insurance</a></li>
+                            <li><a href="index.html#featured"><i class="fas fa-utensils"></i> Food & Beverage</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="sidebar-widget">
+                        <h3>Recent Articles</h3>
+                        <div class="recent-articles" id="recentArticles">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-widget social-widget">
+                        <h3>Follow Us</h3>
+                        <div class="social-buttons">
+                            <a href="https://facebook.com" target="_blank" class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" class="social-btn twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://pinterest.com" target="_blank" class="social-btn pinterest">
+                                <i class="fab fa-pinterest-p"></i>
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            
+            <div class="related-articles">
+                <h2>Related Articles</h2>
+                <div class="related-grid" id="relatedArticles">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#E8C5C3"/>
+                            <path d="M20 8L25 18H15L20 8Z" fill="white" opacity="0.8"/>
+                            <circle cx="20" cy="25" r="6" fill="white" opacity="0.8"/>
+                        </svg>
+                        <span>NexusCraft</span>
+                    </div>
+                    <p class="footer-description">Your guide to a beautiful lifestyle. Discover inspiration in fashion, beauty, home, travel, and more.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html#featured">Fashion & Accessories</a></li>
+                        <li><a href="index.html#featured">Health & Beauty</a></li>
+                        <li><a href="index.html#featured">Home & Garden</a></li>
+                        <li><a href="index.html#featured">Travel & Accommodation</a></li>
+                        <li><a href="index.html#featured">Finance & Insurance</a></li>
+                        <li><a href="index.html#featured">Food & Beverage</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get updates on our latest articles</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 NexusCraft. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/article.js"></script>
+</body>
+</html>
+

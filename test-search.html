@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Test - NexusCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div style="padding: 2rem;">
+        <h1>搜索功能测试</h1>
+        <p>点击搜索图标测试搜索功能：</p>
+        
+        <div class="search-icon" id="searchIcon" style="cursor: pointer; font-size: 2rem; margin: 2rem 0;">
+            <i class="fas fa-search"></i> 点击这里搜索
+        </div>
+        
+        <div id="status" style="background: #f0f0f0; padding: 1rem; border-radius: 10px; margin: 2rem 0;">
+            <strong>状态：</strong> 等待测试...
+        </div>
+        
+        <div id="articlesGrid" class="articles-grid"></div>
+        <div id="pagination" class="pagination"></div>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search articles...">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script>
+        const statusDiv = document.getElementById('status');
+        
+        // 检查数据是否加载
+        if (typeof blogPosts !== 'undefined') {
+            statusDiv.innerHTML += '<br>✅ blogPosts 数据已加载，共 ' + blogPosts.length + ' 篇文章';
+        } else {
+            statusDiv.innerHTML += '<br>❌ blogPosts 数据未加载';
+        }
+        
+        // 检查搜索相关元素
+        const searchIcon = document.getElementById('searchIcon');
+        const searchModal = document.getElementById('searchModal');
+        const searchClose = document.getElementById('searchClose');
+        const searchInput = document.getElementById('searchInput');
+        
+        if (searchIcon) {
+            statusDiv.innerHTML += '<br>✅ searchIcon 元素存在';
+            searchIcon.addEventListener('click', () => {
+                statusDiv.innerHTML += '<br>🔍 搜索图标被点击';
+                searchModal.classList.add('active');
+                searchInput.focus();
+                statusDiv.innerHTML += '<br>✅ 搜索模态框已打开';
+            });
+        } else {
+            statusDiv.innerHTML += '<br>❌ searchIcon 元素不存在';
+        }
+        
+        if (searchModal) {
+            statusDiv.innerHTML += '<br>✅ searchModal 元素存在';
+        } else {
+            statusDiv.innerHTML += '<br>❌ searchModal 元素不存在';
+        }
+        
+        if (searchClose) {
+            statusDiv.innerHTML += '<br>✅ searchClose 按钮存在';
+            searchClose.addEventListener('click', () => {
+                searchModal.classList.remove('active');
+                statusDiv.innerHTML += '<br>✅ 搜索模态框已关闭';
+            });
+        } else {
+            statusDiv.innerHTML += '<br>❌ searchClose 按钮不存在';
+        }
+        
+        if (searchInput) {
+            statusDiv.innerHTML += '<br>✅ searchInput 输入框存在';
+            searchInput.addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase();
+                statusDiv.innerHTML += '<br>🔍 搜索词: "' + searchTerm + '"';
+                
+                if (typeof blogPosts !== 'undefined') {
+                    const results = blogPosts.filter(post =>
+                        post.title.toLowerCase().includes(searchTerm) ||
+                        post.excerpt.toLowerCase().includes(searchTerm) ||
+                        post.category.toLowerCase().includes(searchTerm)
+                    );
+                    statusDiv.innerHTML += '<br>📊 找到 ' + results.length + ' 个结果';
+                }
+            });
+        } else {
+            statusDiv.innerHTML += '<br>❌ searchInput 输入框不存在';
+        }
+        
+        // 点击模态框背景关闭
+        if (searchModal) {
+            searchModal.addEventListener('click', (e) => {
+                if (e.target === searchModal) {
+                    searchModal.classList.remove('active');
+                    statusDiv.innerHTML += '<br>✅ 点击背景关闭模态框';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusCraft Logo 预览</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+        
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .preview-card {
+            background: #f9f9f9;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 2px solid #e0e0e0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .preview-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        
+        .preview-card h3 {
+            margin-bottom: 1.5rem;
+            color: #555;
+            font-size: 1.2rem;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+        
+        .dark-bg {
+            background: #2c3e50 !important;
+        }
+        
+        .color-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        }
+        
+        .size-info {
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        .comparison-section {
+            margin-top: 3rem;
+            padding: 2rem;
+            background: #f0f4f8;
+            border-radius: 15px;
+        }
+        
+        .comparison-section h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        
+        .comparison-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .comparison-item h3 {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        .old-logo {
+            opacity: 0.7;
+        }
+        
+        .new-badge {
+            display: inline-block;
+            background: #4CAF50;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-left: 0.5rem;
+        }
+        
+        .old-badge {
+            display: inline-block;
+            background: #999;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-left: 0.5rem;
+        }
+        
+        .features {
+            margin-top: 3rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, #E8C5C3 0%, #C9D5D0 100%);
+            border-radius: 15px;
+            color: #333;
+        }
+        
+        .features h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .feature-item {
+            background: rgba(255,255,255,0.9);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .feature-item .icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feature-item h4 {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+        
+        .feature-item p {
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 NexusCraft 新Logo预览</h1>
+        <p class="subtitle">体现"连接"与"创作"的品牌理念</p>
+        
+        <!-- 不同尺寸预览 -->
+        <div class="preview-grid">
+            <div class="preview-card">
+                <h3>标准尺寸</h3>
+                <div class="logo-container">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient1)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient1)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient1)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                </div>
+                <p class="size-info">40×40px - 导航栏</p>
+            </div>
+            
+            <div class="preview-card">
+                <h3>小尺寸</h3>
+                <div class="logo-container">
+                    <svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient2)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient2)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient2)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                </div>
+                <p class="size-info">24×24px - 移动端</p>
+            </div>
+            
+            <div class="preview-card">
+                <h3>大尺寸</h3>
+                <div class="logo-container">
+                    <svg width="80" height="80" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient3)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient3)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient3)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                </div>
+                <p class="size-info">80×80px - 社交媒体</p>
+            </div>
+            
+            <div class="preview-card">
+                <h3>深色背景</h3>
+                <div class="logo-container dark-bg">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient4)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient4)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient4)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                </div>
+                <p class="size-info">深色模式测试</p>
+            </div>
+            
+            <div class="preview-card">
+                <h3>彩色背景</h3>
+                <div class="logo-container color-bg">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient5" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient5" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient5)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient5)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient5)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                </div>
+                <p class="size-info">渐变背景测试</p>
+            </div>
+            
+            <div class="preview-card">
+                <h3>带文字</h3>
+                <div class="logo-container" style="justify-content: flex-start; padding-left: 1rem;">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient6" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient6" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient6)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient6)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient6)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                    <span style="margin-left: 0.75rem; font-weight: 600; color: #333; font-size: 1.2rem;">NexusCraft</span>
+                </div>
+                <p class="size-info">完整品牌标识</p>
+            </div>
+        </div>
+        
+        <!-- 新旧对比 -->
+        <div class="comparison-section">
+            <h2>新旧Logo对比</h2>
+            <div class="comparison-grid">
+                <div class="comparison-item old-logo">
+                    <h3>旧版Logo <span class="old-badge">已过时</span></h3>
+                    <svg width="80" height="80" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" fill="#E8C5C3"/>
+                        <path d="M20 8L25 18H15L20 8Z" fill="white" opacity="0.8"/>
+                        <circle cx="20" cy="25" r="6" fill="white" opacity="0.8"/>
+                    </svg>
+                    <p style="margin-top: 1rem; color: #666;">简单的几何形状，缺乏品牌故事</p>
+                </div>
+                
+                <div class="comparison-item">
+                    <h3>新版Logo <span class="new-badge">最新版</span></h3>
+                    <svg width="80" height="80" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGradient7" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#D4B5B0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#C9D5D0;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="accentGradient7" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#E8C5C3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#D4A5A5;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="20" cy="20" r="19" fill="url(#bgGradient7)"/>
+                        <circle cx="12" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="28" cy="12" r="3.5" fill="white" opacity="0.9"/>
+                        <circle cx="20" cy="24" r="3.5" fill="url(#accentGradient7)"/>
+                        <line x1="12" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="28" y1="12" x2="20" y2="24" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="white" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+                        <path d="M20 27 L22 31 L20 32 L18 31 Z" fill="url(#accentGradient7)" opacity="0.8"/>
+                        <circle cx="20" cy="30" r="1.5" fill="#E8C5C3"/>
+                    </svg>
+                    <p style="margin-top: 1rem; color: #666;">体现连接与创作，富有层次和故事性</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 设计特点 -->
+        <div class="features">
+            <h2>✨ 设计特点</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="icon">🔗</div>
+                    <h4>连接理念</h4>
+                    <p>三个节点象征创作者、平台、读者的连接</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="icon">🎨</div>
+                    <h4>创作精神</h4>
+                    <p>底部火花代表创意和手工制作</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="icon">🌈</div>
+                    <h4>莫兰迪色系</h4>
+                    <p>低饱和度渐变，温暖柔和</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="icon">📐</div>
+                    <h4>矢量可缩放</h4>
+                    <p>SVG格式，任意尺寸完美显示</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="icon">✨</div>
+                    <h4>视觉层次</h4>
+                    <p>渐变背景到前景元素，层次分明</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="icon">💎</div>
+                    <h4>品牌故事</h4>
+                    <p>每个元素都有明确的象征意义</p>
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 3rem; padding: 2rem; background: #f9f9f9; border-radius: 15px; text-align: center;">
+            <h3 style="margin-bottom: 1rem; color: #333;">📄 查看详细说明</h3>
+            <p style="color: #666; margin-bottom: 1rem;">完整的Logo设计理念、使用规范和技术细节</p>
+            <p style="color: #999; font-size: 0.9rem;">请查看项目根目录中的 <strong>Logo更新说明.txt</strong> 文件</p>
+        </div>
+    </div>
+</body>
+</html>
+
