@@ -1,0 +1,8 @@
+name = "nexuscraft"
+compatibility_date = "2025-12-03"
+
+# Serve the whole repository root as static assets on Cloudflare Workers
+[assets]
+directory = "."
+
+
