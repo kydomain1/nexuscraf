@@ -1,6 +1,6 @@
 {
   // Cloudflare Worker / Assets configuration for NexusCraft static site
-  "name": "nexuscraft",
+  "name": "nexuscraf",
   "compatibility_date": "2025-12-03",
 
   // Deploy the current repository root as a directory of static assets
